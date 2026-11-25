@@ -1,2 +1,15 @@
-hal_attribute_lineage(cameradesktop)
-hal_attribute_lineage(ifaa)
+# Expanded form of LineageOS's hal_attribute_lineage() macro (device/lineage/sepolicy),
+# which PenguinOS doesn't ship.
+attribute hal_cameradesktop;
+expandattribute hal_cameradesktop true;
+attribute hal_cameradesktop_client;
+expandattribute hal_cameradesktop_client true;
+attribute hal_cameradesktop_server;
+expandattribute hal_cameradesktop_server false;
+
+attribute hal_ifaa;
+expandattribute hal_ifaa true;
+attribute hal_ifaa_client;
+expandattribute hal_ifaa_client true;
+attribute hal_ifaa_server;
+expandattribute hal_ifaa_server false;
