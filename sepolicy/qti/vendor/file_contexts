@@ -35,7 +35,7 @@
 /dev/block/platform/soc/4804000\.ufshc/by-name/prodpersist    u:object_r:vendor_prodpersist_block_device:s0
 /dev/block/platform/soc/4804000\.ufshc/by-name/utags          u:object_r:vendor_utags_block_device:s0
 /dev/block/platform/soc/4804000\.ufshc/by-name/utagsBackup    u:object_r:vendor_utags_block_device:s0
-/dev/block/platform/soc/c0c4000\.sdhci/by-name/persist2       u:object_r:persist_block_device:s0
+/dev/block/platform/soc/c0c4000\.sdhci/by-name/persist2       u:object_r:vendor_persist_block_device:s0
 
 # Partition mountpoints
 /fsg                   u:object_r:fsg_file:s0
