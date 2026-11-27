@@ -13,7 +13,7 @@ phony {
 phony {
     name: "MotoEuicc",
     required: [
-        "EuiccPolicy",
+        // EuiccPolicy is LineageOS-only (not in PenguinOS)
         "EuiccPolicyMoto",
     ]
 }
