@@ -41,4 +41,17 @@
 
     </PreferenceCategory>
 
+    <PreferenceCategory
+        android:key="touchscreen_key"
+        android:title="@string/touchscreen_title">
+
+        <SwitchPreferenceCompat
+            android:key="touch_high_polling"
+            android:defaultValue="false"
+            android:persistent="false"
+            android:title="@string/high_touch_polling_title"
+            android:summary="@string/high_touch_polling_summary" />
+
+    </PreferenceCategory>
+
 </PreferenceScreen>

@@ -7,13 +7,28 @@
 package org.lineageos.settings.device
 
 import android.os.Bundle
+import android.os.SystemProperties
 import android.view.MenuItem
+import androidx.preference.SwitchPreferenceCompat
 import com.android.settingslib.widget.SettingsBasePreferenceFragment
 
 class ActionsPreferenceFragment : SettingsBasePreferenceFragment() {
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
         setPreferencesFromResource(R.xml.actions_panel, rootKey)
+        // High touch polling rate: vendor init writes the Goodix interpolation node on this property
+        findPreference<SwitchPreferenceCompat>(KEY_TOUCH_HIGH_POLLING)?.apply {
+            isChecked = SystemProperties.getBoolean(PROP_TOUCH_HIGH_POLLING, false)
+            setOnPreferenceChangeListener { _, value ->
+                SystemProperties.set(PROP_TOUCH_HIGH_POLLING, if (value as Boolean) "1" else "0")
+                true
+            }
+        }
+    }
+
+    companion object {
+        private const val KEY_TOUCH_HIGH_POLLING = "touch_high_polling"
+        private const val PROP_TOUCH_HIGH_POLLING = "persist.sys.touch.high_polling"
     }
 
     @Deprecated("Deprecated in Java")

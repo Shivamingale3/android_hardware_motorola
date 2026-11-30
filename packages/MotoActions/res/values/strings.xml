@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Strings MotoActions used from LineageOS packages/resources/devicesettings (org.lineageos.settings.resources),
+     which PenguinOS does not ship. Copied verbatim:
+     SPDX-FileCopyrightText: 2013-2016 The CyanogenMod Project
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="actions_title">Actions</string>
+    <string name="ambient_display_always_on_summary">Show time, notification icons, and other info. Increased battery usage.</string>
+    <string name="ambient_display_always_on_title">Always on</string>
+    <string name="ambient_display_enable_summary">Wake screen when you receive notifications</string>
+    <string name="ambient_display_enable_title">Use ambient display</string>
+    <string name="ambient_display_gestures_title">Ambient display gestures</string>
+    <string name="ambient_display_title">Ambient display</string>
+    <string name="chop_chop_gesture_summary">Toggle flashlight when using the chop-chop gesture</string>
+    <string name="chop_chop_gesture_title">Chop-chop</string>
+    <string name="device_gestures_panel_summary">Special device gestures</string>
+    <string name="device_settings_app_name">Advanced settings</string>
+    <string name="flip_to_mute_summary">Place the phone face down to silence notifications and calls</string>
+    <string name="flip_to_mute_title">Flip for Do Not Disturb</string>
+    <string name="hand_wave_gesture_summary">Pulse notifications on hand wave</string>
+    <string name="hand_wave_gesture_title">Hand wave</string>
+    <string name="hand_wave_silencer_summary">Silence incoming calls by waving your hand across the screen</string>
+    <string name="hand_wave_silencer_title">Wave to silence</string>
+    <string name="lift_to_silence_summary">Lift the phone to silence incoming calls. It only works when your phone starts flat</string>
+    <string name="lift_to_silence_title">Pick up to stop ringing</string>
+    <string name="moto_gestures_panel_title">Moto gestures</string>
+    <string name="pick_up_gesture_summary">Pulse notifications on pick-up</string>
+    <string name="pick_up_gesture_title">Pick-up</string>
+    <string name="pocket_gesture_summary">Pulse notifications on removal from pocket</string>
+    <string name="pocket_gesture_title">Pocket</string>
+
+    <!-- PenguinOS: touchscreen -->
+    <string name="touchscreen_title">Touchscreen</string>
+    <string name="high_touch_polling_title">High touch polling rate</string>
+    <string name="high_touch_polling_summary">Faster touch response for games. Uses a little more battery</string>
+</resources>
