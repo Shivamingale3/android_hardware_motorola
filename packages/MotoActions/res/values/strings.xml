@@ -38,6 +38,6 @@
     <string name="high_touch_polling_summary">Faster touch response for games. Uses a little more battery</string>
     <!-- PenguinOS: battery -->
     <string name="battery_title">Battery</string>
-    <string name="charge_limit_title">Limit charging to 80%</string>
-    <string name="charge_limit_summary">Stops charging at 80% and resumes below 75% to slow down battery wear</string>
+    <string name="charge_limit_title" formatted="false">Limit charging to 80%</string>
+    <string name="charge_limit_summary" formatted="false">Stops charging at 80% and resumes below 75% to slow down battery wear</string>
 </resources>
