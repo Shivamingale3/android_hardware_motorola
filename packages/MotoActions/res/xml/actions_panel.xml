@@ -54,4 +54,17 @@
 
     </PreferenceCategory>
 
+    <PreferenceCategory
+        android:key="battery_key"
+        android:title="@string/battery_title">
+
+        <SwitchPreferenceCompat
+            android:key="charge_limit"
+            android:defaultValue="false"
+            android:persistent="false"
+            android:title="@string/charge_limit_title"
+            android:summary="@string/charge_limit_summary" />
+
+    </PreferenceCategory>
+
 </PreferenceScreen>

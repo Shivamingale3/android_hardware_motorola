@@ -24,11 +24,21 @@ class ActionsPreferenceFragment : SettingsBasePreferenceFragment() {
                 true
             }
         }
+        // Charge limit: vendor init programs the Motorola adaptive charge driver (stop at 80, resume at 75)
+        findPreference<SwitchPreferenceCompat>(KEY_CHARGE_LIMIT)?.apply {
+            isChecked = SystemProperties.getBoolean(PROP_CHARGE_LIMIT, false)
+            setOnPreferenceChangeListener { _, value ->
+                SystemProperties.set(PROP_CHARGE_LIMIT, if (value as Boolean) "1" else "0")
+                true
+            }
+        }
     }
 
     companion object {
         private const val KEY_TOUCH_HIGH_POLLING = "touch_high_polling"
         private const val PROP_TOUCH_HIGH_POLLING = "persist.sys.touch.high_polling"
+        private const val KEY_CHARGE_LIMIT = "charge_limit"
+        private const val PROP_CHARGE_LIMIT = "persist.sys.charge_limit"
     }
 
     @Deprecated("Deprecated in Java")
